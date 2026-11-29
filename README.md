@@ -5,7 +5,7 @@ Code to reproduce the experiments, quantitative analyses and figures in the manu
 BenthicComplexVision estimates rugosity, fractal dimension and height range from a single top-down reef image, using monocular depth-estimation models. The manuscript compares it against photogrammetry (Agisoft Metashape) on five synthetic reef models with ground truth and on 17 natural reef quadrats from French Polynesia.
 
 **Links**
-- Manuscript data and code (Zenodo): https://zenodo.org/records/20519934?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjQwMWVjMDZmLTk0ZTItNDAwOS1iZGRmLTI3MTk2MGYxZTk4ZCIsImRhdGEiOnt9LCJyYW5kb20iOiJiNzQ2MDZmZTVhN2FkMzAzN2RhMzY2MDNiM2Q0OTFmNiJ9.PXi_kN1xol6kbPZcQKnSj-uW-nbbOpmer5-1qRXiR6gegTmfKRyP45DRTBAFdo3nv5WEXRfQaQf-OTUrDbrFrg
+- Manuscript data and code (Zenodo): https://doi.org/10.5281/zenodo.20519934
 - Web tool and user manual: https://benthic-complex-vision.hkustvgd.com/
 - Video demo: https://youtu.be/HnpyYJRPlvg
 
