@@ -1,13 +1,13 @@
-# BenthicComplexVision: Supplementary Materials
+# BenthicComplexVision: Code
 
 Code to reproduce the experiments, quantitative analyses and figures in the manuscript *"BenthicComplexVision: AI-based structural complexity estimation from single underwater images"*.
 
 BenthicComplexVision estimates rugosity, fractal dimension and height range from a single top-down reef image, using monocular depth-estimation models. The manuscript compares it against photogrammetry (Agisoft Metashape) on five synthetic reef models with ground truth and on 17 natural reef quadrats from French Polynesia.
 
 **Links**
+- Access the publication at: https://doi.org/10.1016/j.ecoinf.2026.104188
 - Manuscript data and code (Zenodo): https://doi.org/10.5281/zenodo.20519934
-- Web tool and user manual: https://benthic-complex-vision.hkustvgd.com/
-- Video demo: https://youtu.be/HnpyYJRPlvg
+- Web tool with a user manual and video demo: https://benthic-complex-vision.hkustvgd.com/
 
 ---
 
@@ -251,3 +251,5 @@ Scripts 7–9 do not create `figure/`. If the folder is missing, create it first
 1. **Model weights are not included.** Download the official checkpoints for Depth Anything V2, Marigold, MoGe and Depth Pro, and check each model's licence. Links are in the README inside each sub-folder.
 2. **Re-running steps.** Each script overwrites its outputs, so you can re-run any step after changing parameters.
 3. **Missing reference files.** If Stage 2 fails with a "file not found" error for `photogrammetry.xlsx` or `artifical_reef_gt.xlsx`, check that Step 0 was completed and that both files are in `output/`.
+
+**For any problem or bug** Raise a new issue, and we will fix it as soon as possible. Otherwise, contact ykwongaq[at]gmail.com or gonzalo.prb[at].gmail.com
