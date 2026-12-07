@@ -7,7 +7,8 @@ BenthicComplexVision estimates rugosity, fractal dimension and height range from
 **Links**
 - Access the publication at: https://doi.org/10.1016/j.ecoinf.2026.104188
 - Manuscript data and code (Zenodo): https://doi.org/10.5281/zenodo.20519934
-- Web tool with a user manual and video demo: https://benthic-complex-vision.hkustvgd.com/
+  
+- Website tool (with a user manual and video demo): https://benthic-complex-vision.hkustvgd.com/
 
 ---
 
